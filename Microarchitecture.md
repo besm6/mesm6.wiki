@@ -4,7 +4,7 @@
 
 ## Схема формирования микрокоманды
 
-TODO
+![Micro-instruction](files/sch-micro-instruction-small.png)
 
 ## Схема устройства управления
 
